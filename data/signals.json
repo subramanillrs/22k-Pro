@@ -1,5 +1,5 @@
 {
-  "calculated_at": "2026-11-28T23:29:12.118575+05:30",
+  "calculated_at": "2026-11-29T04:10:19.820200+05:30",
   "price_points_used": 30,
   "rsi": {
     "rsi_14": 28.64,
@@ -7,16 +7,16 @@
     "rsi_signal": "BUY"
   },
   "ema_crossover": {
-    "ema_9": 11738.7,
-    "ema_21": 12078.86,
-    "momentum": -340.16,
-    "momentum_pct": -2.8161,
+    "ema_9": 11734.58,
+    "ema_21": 12028.47,
+    "momentum": -293.89,
+    "momentum_pct": -2.4433,
     "signal": "bearish"
   },
   "forecast": {
-    "forecast_1d": 11392,
-    "forecast_3d": 11260,
-    "forecast_7d": 10997,
+    "forecast_1d": 11461,
+    "forecast_3d": 11357,
+    "forecast_7d": 11148,
     "trend_direction": "down",
     "confidence": 0.82
   },
@@ -28,14 +28,14 @@
     "near_resistance": false
   },
   "sentiment": {
-    "sentiment_score": 35,
+    "sentiment_score": 36,
     "sentiment_label": "Bearish",
     "action_hint": "Bearish drift; wait for support stabilization before buying.",
     "components": {
       "rsi_score": 28.64,
-      "momentum_score": 7.76,
+      "momentum_score": 13.35,
       "var_risk_score": 68.0,
-      "spread_score": 78.45
+      "spread_score": 74.5
     }
   }
 }
