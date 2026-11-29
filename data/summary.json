@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:29:52.727496+05:30",
+  "generated_at": "2026-11-30T00:03:40.822098+05:30",
   "all_time_high": {
     "rate_22k": 16800,
     "date": "2026-01-29"
@@ -10,44 +10,44 @@
   },
   "current_month": {
     "month": "2026-11",
-    "average_22k": 12459,
+    "average_22k": 12450,
     "high": 13385,
     "low": 11420
   },
   "current_year": {
     "year": "2026",
-    "average_22k": 13733,
+    "average_22k": 13729,
     "high": 16800,
     "low": 11420
   },
   "last_30_records": {
-    "average_22k": 12411,
+    "average_22k": 12377,
     "high": 13385,
     "low": 11420
   },
-  "total_records": 1419,
+  "total_records": 1420,
   "quant": {
-    "calculated_at": "2026-11-29T21:29:52.717459+05:30",
+    "calculated_at": "2026-11-30T00:03:40.807834+05:30",
     "rate_22k": 11720,
     "rate_8g": 93760,
-    "volatility_30d_annualized": 0.2303,
-    "volatility_30d_pct": 23.03,
-    "volatility_daily_pct": 1.451,
-    "var_95_1d_amount": 279.65,
-    "var_95_1d_pct": 2.39,
-    "var_95_1d_8g_amount": 2237.23,
-    "var_95_1d_lower_bound": 11440,
-    "var_95_1d_upper_bound": 12000,
+    "volatility_30d_annualized": 0.2221,
+    "volatility_30d_pct": 22.21,
+    "volatility_daily_pct": 1.399,
+    "var_95_1d_amount": 269.69,
+    "var_95_1d_pct": 2.3,
+    "var_95_1d_8g_amount": 2157.53,
+    "var_95_1d_lower_bound": 11450,
+    "var_95_1d_upper_bound": 11990,
     "max_drawdown_30d_pct": 14.68,
-    "chennai_premium_amount": 151,
-    "chennai_premium_pct": 1.31,
+    "chennai_premium_amount": 241,
+    "chennai_premium_pct": 2.1,
     "sowcarpet_wholesale_22k": 11675,
     "sowcarpet_discount_pct": -0.38,
     "retail_showroom_spread": 180,
     "retail_showroom_rate_22k": 11900,
     "retail_showroom_markup_pct": 1.54,
     "submarket_spreads": {
-      "calculated_at": "2026-11-29T21:29:52.717925+05:30",
+      "calculated_at": "2026-11-30T00:03:40.808485+05:30",
       "reference_mjdma_22k": 11720,
       "reference_mjdma_24k": 12785,
       "sowcarpet": {
@@ -150,7 +150,7 @@
         "description": "Gross margin between Sowcarpet wholesale raw bar cash rate and T. Nagar showroom retail price"
       }
     },
-    "ibja_benchmark_rate": 11569,
+    "ibja_benchmark_rate": 11479,
     "macro_parity": {
       "implied_comex_usd_oz": 3943.8,
       "usd_inr_benchmark": 87.8,
@@ -163,12 +163,12 @@
     },
     "volatility_cone": {
       "horizon_7d": {
-        "lower": 11003,
-        "upper": 12484
+        "lower": 11028,
+        "upper": 12456
       },
       "horizon_30d": {
-        "lower": 10284,
-        "upper": 13356
+        "lower": 10332,
+        "upper": 13294
       },
       "prob_test_upper_pct": 0.1,
       "prob_test_lower_pct": 5.0
