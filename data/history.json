@@ -18273,8 +18273,8 @@
   },
   {
     "date": "2026-11-29",
-    "time": "04:10:19",
-    "timestamp": "2026-11-29T04:10:19.781899+05:30",
+    "time": "15:04:02",
+    "timestamp": "2026-11-29T15:04:02.528282+05:30",
     "session": "PM",
     "rate_22k": 11720,
     "rate_24k": 12785,
@@ -18290,9 +18290,9 @@
     "agreement": true,
     "livechennai_rate": 11720,
     "goodreturns_rate": 11720,
-    "ibja_rate_22k": 11479,
-    "chennai_premium_amount": 241,
-    "chennai_premium_pct": 2.1,
+    "ibja_rate_22k": 11569,
+    "chennai_premium_amount": 151,
+    "chennai_premium_pct": 1.31,
     "sowcarpet_wholesale_22k": 11675,
     "retail_showroom_spread": 180
   }

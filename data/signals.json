@@ -1,5 +1,5 @@
 {
-  "calculated_at": "2026-11-29T09:01:08.836033+05:30",
+  "calculated_at": "2026-11-29T15:04:02.576876+05:30",
   "price_points_used": 30,
   "rsi": {
     "rsi_14": 28.64,
@@ -28,14 +28,14 @@
     "near_resistance": false
   },
   "sentiment": {
-    "sentiment_score": 36,
+    "sentiment_score": 37,
     "sentiment_label": "Bearish",
     "action_hint": "Bearish drift; wait for support stabilization before buying.",
     "components": {
       "rsi_score": 28.64,
       "momentum_score": 13.35,
       "var_risk_score": 68.0,
-      "spread_score": 74.5
+      "spread_score": 78.45
     }
   }
 }
