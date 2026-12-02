@@ -18495,5 +18495,30 @@
     "chennai_premium_pct": 1.22,
     "sowcarpet_wholesale_22k": 11570,
     "retail_showroom_spread": 180
+  },
+  {
+    "date": "2026-12-03",
+    "time": "04:58:23",
+    "timestamp": "2026-12-03T04:58:23.597646+05:30",
+    "session": "PM",
+    "rate_22k": 11615,
+    "rate_24k": 12671,
+    "weight_1g": 11615,
+    "weight_8g": 92920,
+    "rate_8g": 92920,
+    "previous_close_22k": 11615,
+    "change": 0,
+    "changed": false,
+    "source": "LiveChennai (MJDMA verified)",
+    "source_url": "https://www.livechennai.com/gold_silverrate.asp",
+    "type": "intraday",
+    "agreement": true,
+    "livechennai_rate": 11615,
+    "goodreturns_rate": 11615,
+    "ibja_rate_22k": 11358,
+    "chennai_premium_amount": 257,
+    "chennai_premium_pct": 2.26,
+    "sowcarpet_wholesale_22k": 11570,
+    "retail_showroom_spread": 180
   }
 ]
