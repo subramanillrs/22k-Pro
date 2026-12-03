@@ -1,9 +1,9 @@
 {
   "date": "2026-12-03",
-  "rate_22k": 11358,
-  "rate_24k": 12400,
-  "rate_22k_10g": 113580,
-  "rate_24k_10g": 123996,
+  "rate_22k": 11444,
+  "rate_24k": 12493,
+  "rate_22k_10g": 114439,
+  "rate_24k_10g": 124933,
   "am_22k": 11358,
   "pm_22k": 11444,
   "am_24k": 12400,
@@ -17,7 +17,7 @@
   "purity_24k": "999",
   "source": "IBJA Official (ibjarates.com)",
   "url": "https://ibjarates.com",
-  "fetched_at": "2026-12-03T04:58:21.972451+05:30",
+  "fetched_at": "2026-12-03T17:49:25.084758+05:30",
   "status": "success",
   "is_fallback": false
 }
