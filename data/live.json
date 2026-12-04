@@ -1,29 +1,29 @@
 {
-  "rate_22k": 11900,
-  "rate_8g": 95200,
+  "rate_22k": 11800,
+  "rate_8g": 94400,
   "currency": "INR",
   "city": "Chennai",
   "purity": "22K",
   "date": "2026-12-04",
-  "time": "08:07:12",
-  "timestamp": "2026-12-04T08:07:12.126015+05:30",
-  "changed": false,
+  "time": "13:34:07",
+  "timestamp": "2026-12-04T13:34:07.142566+05:30",
+  "changed": true,
   "previous_rate_22k": 11900,
-  "change": 0,
+  "change": -100,
   "sources": {
     "livechennai": {
       "source": "LiveChennai",
-      "rate_22k": 11900,
-      "rate_24k": 12982,
-      "rate_8g": 95200,
+      "rate_22k": 11800,
+      "rate_24k": 12873,
+      "rate_8g": 94400,
       "url": "https://www.livechennai.com/gold_silverrate.asp",
-      "fetched_at": "2026-12-04T08:07:11.316001+05:30"
+      "fetched_at": "2026-12-04T13:34:06.324852+05:30"
     },
     "goodreturns": {
       "source": "GoodReturns",
-      "rate_22k": 11911,
+      "rate_22k": 11800,
       "url": "https://www.goodreturns.in/gold-rates/chennai.html",
-      "fetched_at": "2026-12-04T08:07:11.255158+05:30"
+      "fetched_at": "2026-12-04T13:34:05.667751+05:30"
     },
     "ibja": {
       "date": "2026-12-04",
@@ -44,38 +44,38 @@
       "purity_24k": "999",
       "source": "IBJA Official (ibjarates.com)",
       "url": "https://ibjarates.com",
-      "fetched_at": "2026-12-04T08:07:10.779370+05:30",
+      "fetched_at": "2026-12-04T13:34:05.559198+05:30",
       "status": "success",
       "is_fallback": false
     }
   },
   "source_update_times": [
-    "2026-12-04T08:07:11.316001+05:30",
-    "2026-12-04T08:07:11.255158+05:30",
-    "2026-12-04T08:07:10.779370+05:30"
+    "2026-12-04T13:34:06.324852+05:30",
+    "2026-12-04T13:34:05.667751+05:30",
+    "2026-12-04T13:34:05.559198+05:30"
   ],
   "source_rates": [
-    11900,
-    11911,
+    11800,
+    11800,
     11544
   ],
   "sources_agree": true,
-  "last_checked_at": "2026-12-04T08:07:12.126015+05:30",
+  "last_checked_at": "2026-12-04T13:34:07.142566+05:30",
   "source": "LiveChennai (MJDMA verified)",
-  "last_checked": "2026-12-04T08:07:12.126015+05:30",
+  "last_checked": "2026-12-04T13:34:07.142566+05:30",
   "agreement": true,
   "session": "AM",
-  "rate_24k": 12982,
-  "weight_1g": 11900,
-  "weight_8g": 95200,
-  "livechennai_rate": 11900,
-  "goodreturns_rate": 11911,
-  "livechennai_fetched_at": "2026-12-04T08:07:11.316001+05:30",
-  "goodreturns_fetched_at": "2026-12-04T08:07:11.255158+05:30",
+  "rate_24k": 12873,
+  "weight_1g": 11800,
+  "weight_8g": 94400,
+  "livechennai_rate": 11800,
+  "goodreturns_rate": 11800,
+  "livechennai_fetched_at": "2026-12-04T13:34:06.324852+05:30",
+  "goodreturns_fetched_at": "2026-12-04T13:34:05.667751+05:30",
   "livechennai_url": "https://www.livechennai.com/gold_silverrate.asp",
   "goodreturns_url": "https://www.goodreturns.in/gold-rates/chennai.html",
-  "updated_at": "2026-12-04T08:07:12.126015+05:30",
-  "verified_at": "2026-12-04T08:07:12.126015+05:30",
+  "updated_at": "2026-12-04T13:34:07.142566+05:30",
+  "verified_at": "2026-12-04T13:34:07.142566+05:30",
   "ibja": {
     "date": "2026-12-04",
     "rate_22k": 11544,
@@ -95,68 +95,68 @@
     "purity_24k": "999",
     "source": "IBJA Official (ibjarates.com)",
     "url": "https://ibjarates.com",
-    "fetched_at": "2026-12-04T08:07:10.779370+05:30",
+    "fetched_at": "2026-12-04T13:34:05.559198+05:30",
     "status": "success",
     "is_fallback": false
   },
   "ibja_rate_22k": 11544,
   "ibja_rate_24k": 12602,
-  "chennai_premium_amount": 356,
-  "chennai_premium_pct": 3.08,
+  "chennai_premium_amount": 256,
+  "chennai_premium_pct": 2.22,
   "consensus": {
-    "consensus_rate": 11903,
-    "confidence": 100,
+    "consensus_rate": 11819,
+    "confidence": 95,
     "sources_count": 3,
     "breakdown": {
       "livechennai": {
-        "rate": 11900,
+        "rate": 11800,
         "modified_z": 0.0,
         "is_outlier": false,
         "base_weight": 0.4,
         "reliability_weight": 0.4,
-        "deviation": -3,
-        "deviation_pct": -0.03,
+        "deviation": -19,
+        "deviation_pct": -0.16,
         "effective_weight": 0.5
       },
       "goodreturns": {
-        "rate": 11911,
-        "modified_z": 0.31,
+        "rate": 11800,
+        "modified_z": 0.0,
         "is_outlier": false,
         "base_weight": 0.25,
         "reliability_weight": 0.25,
-        "deviation": 8,
-        "deviation_pct": 0.07,
+        "deviation": -19,
+        "deviation_pct": -0.16,
         "effective_weight": 0.312
       },
       "ibja": {
         "rate": 11900,
-        "modified_z": 0.0,
+        "modified_z": 2.86,
         "is_outlier": false,
         "base_weight": 0.15,
         "reliability_weight": 0.15,
-        "deviation": -3,
-        "deviation_pct": -0.03,
+        "deviation": 81,
+        "deviation_pct": 0.69,
         "effective_weight": 0.187
       }
     },
     "valid": true
   },
-  "sowcarpet_wholesale_22k": 11855,
+  "sowcarpet_wholesale_22k": 11755,
   "sowcarpet_discount_pct": -0.38,
   "retail_showroom_spread": 180,
-  "retail_showroom_rate_22k": 12080,
-  "retail_showroom_markup_pct": 1.51,
+  "retail_showroom_rate_22k": 11980,
+  "retail_showroom_markup_pct": 1.53,
   "submarket_spreads": {
-    "calculated_at": "2026-12-04T08:07:12.125997+05:30",
-    "reference_mjdma_22k": 11900,
-    "reference_mjdma_24k": 12982,
+    "calculated_at": "2026-12-04T13:34:07.142537+05:30",
+    "reference_mjdma_22k": 11800,
+    "reference_mjdma_24k": 12873,
     "sowcarpet": {
       "hub_name": "Sowcarpet Wholesale Bullion",
       "locality": "Mint Street / NSC Bose Road",
       "market_type": "wholesale_bullion",
-      "rate_22k": 11855,
-      "rate_24k": 12933,
-      "rate_8g": 94840,
+      "rate_22k": 11755,
+      "rate_24k": 12824,
+      "rate_8g": 94040,
       "discount_per_g": -45,
       "discount_pct": -0.38,
       "discount_range": {
@@ -165,8 +165,8 @@
         "benchmark_discount": -45
       },
       "rate_range": {
-        "min_rate_22k": 11835,
-        "max_rate_22k": 11865
+        "min_rate_22k": 11735,
+        "max_rate_22k": 11765
       },
       "notes": "Raw bullion cast bars traded wholesale ex-GST, ex-making charges"
     },
@@ -174,11 +174,11 @@
       "hub_name": "T. Nagar Showroom Retail",
       "locality": "Usman Road / Panagal Park",
       "market_type": "retail_showroom",
-      "rate_22k": 12080,
-      "rate_24k": 13178,
-      "rate_8g": 96640,
+      "rate_22k": 11980,
+      "rate_24k": 13069,
+      "rate_8g": 95840,
       "retail_showroom_spread": 180,
-      "markup_pct": 1.51,
+      "markup_pct": 1.53,
       "markup_range": {
         "min_spread": 150,
         "max_spread": 220,
@@ -191,8 +191,8 @@
         "city": "Coimbatore",
         "region": "Western Tamil Nadu",
         "cluster_role": "Industrial Jewelry Manufacturing & Casting Cluster",
-        "rate_22k": 11885,
-        "rate_8g": 95080,
+        "rate_22k": 11785,
+        "rate_8g": 94280,
         "basis_spread": -15,
         "basis_pct": -0.13,
         "basis_range": [
@@ -205,8 +205,8 @@
         "city": "Madurai",
         "region": "Southern Tamil Nadu",
         "cluster_role": "Temple Jewelry & Southern Cultural Retail Hub",
-        "rate_22k": 11915,
-        "rate_8g": 95320,
+        "rate_22k": 11815,
+        "rate_8g": 94520,
         "basis_spread": 15,
         "basis_pct": 0.13,
         "basis_range": [
@@ -219,8 +219,8 @@
         "city": "Tiruchirappalli",
         "region": "Central Tamil Nadu",
         "cluster_role": "Central Transit & Regional Distribution Corridor",
-        "rate_22k": 11895,
-        "rate_8g": 95160,
+        "rate_22k": 11795,
+        "rate_8g": 94360,
         "basis_spread": -5,
         "basis_pct": -0.04,
         "basis_range": [
@@ -233,8 +233,8 @@
         "city": "Salem",
         "region": "North-Western Tamil Nadu",
         "cluster_role": "Bullion Refining & Goldsmithing Cluster",
-        "rate_22k": 11890,
-        "rate_8g": 95120,
+        "rate_22k": 11790,
+        "rate_8g": 94320,
         "basis_spread": -10,
         "basis_pct": -0.08,
         "basis_range": [
@@ -246,14 +246,14 @@
     },
     "value_chain_arbitrage": {
       "gross_spread_amount": 225,
-      "gross_spread_pct": 1.9,
+      "gross_spread_pct": 1.91,
       "description": "Gross margin between Sowcarpet wholesale raw bar cash rate and T. Nagar showroom retail price"
     }
   },
   "previous_close_22k": 11900,
   "previous_close_date": "2026-12-03",
-  "change_8g": 0,
-  "change_pct": 0.0,
-  "intraday_change": 0,
-  "intraday_changed": false
+  "change_8g": -800,
+  "change_pct": -0.84,
+  "intraday_change": -100,
+  "intraday_changed": true
 }
