@@ -1,5 +1,5 @@
 {
-  "calculated_at": "2026-12-08T01:59:51.344149+05:30",
+  "calculated_at": "2026-12-08T05:08:41.060108+05:30",
   "price_points_used": 30,
   "rsi": {
     "rsi_14": 58.54,
@@ -28,14 +28,14 @@
     "near_resistance": false
   },
   "sentiment": {
-    "sentiment_score": 55,
+    "sentiment_score": 57,
     "sentiment_label": "Neutral",
     "action_hint": "High consolidation; maintain disciplined stop levels.",
     "components": {
       "rsi_score": 58.54,
       "momentum_score": 42.37,
       "var_risk_score": 68.0,
-      "spread_score": 62.2
+      "spread_score": 75.8
     }
   }
 }
