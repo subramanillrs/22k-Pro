@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:34:31.267590+05:30",
+  "generated_at": "2026-12-07T11:46:03.823066+05:30",
   "all_time_high": {
     "rate_22k": 16800,
     "date": "2026-01-29"
@@ -10,63 +10,63 @@
   },
   "current_month": {
     "month": "2026-12",
-    "average_22k": 11815,
+    "average_22k": 11826,
     "high": 12100,
     "low": 11490
   },
   "current_year": {
     "year": "2026",
-    "average_22k": 13666,
+    "average_22k": 13663,
     "high": 16800,
     "low": 11420
   },
   "last_30_records": {
-    "average_22k": 12118,
+    "average_22k": 12114,
     "high": 13255,
     "low": 11420
   },
-  "total_records": 1438,
+  "total_records": 1439,
   "quant": {
-    "calculated_at": "2026-12-07T04:34:31.252745+05:30",
-    "rate_22k": 12100,
-    "rate_8g": 96800,
-    "volatility_30d_annualized": 0.2219,
-    "volatility_30d_pct": 22.19,
-    "volatility_daily_pct": 1.398,
-    "var_95_1d_amount": 278.19,
+    "calculated_at": "2026-12-07T11:46:03.809479+05:30",
+    "rate_22k": 11995,
+    "rate_8g": 95960,
+    "volatility_30d_annualized": 0.2223,
+    "volatility_30d_pct": 22.23,
+    "volatility_daily_pct": 1.401,
+    "var_95_1d_amount": 276.37,
     "var_95_1d_pct": 2.3,
-    "var_95_1d_8g_amount": 2225.51,
-    "var_95_1d_lower_bound": 11822,
-    "var_95_1d_upper_bound": 12378,
+    "var_95_1d_8g_amount": 2210.99,
+    "var_95_1d_lower_bound": 11719,
+    "var_95_1d_upper_bound": 12271,
     "max_drawdown_30d_pct": 13.84,
-    "chennai_premium_amount": 628,
-    "chennai_premium_pct": 5.47,
-    "sowcarpet_wholesale_22k": 12055,
-    "sowcarpet_discount_pct": -0.37,
+    "chennai_premium_amount": 523,
+    "chennai_premium_pct": 4.56,
+    "sowcarpet_wholesale_22k": 11950,
+    "sowcarpet_discount_pct": -0.38,
     "retail_showroom_spread": 180,
-    "retail_showroom_rate_22k": 12280,
-    "retail_showroom_markup_pct": 1.49,
+    "retail_showroom_rate_22k": 12175,
+    "retail_showroom_markup_pct": 1.5,
     "submarket_spreads": {
-      "calculated_at": "2026-12-07T04:34:31.253417+05:30",
-      "reference_mjdma_22k": 12100,
-      "reference_mjdma_24k": 13200,
+      "calculated_at": "2026-12-07T11:46:03.810028+05:30",
+      "reference_mjdma_22k": 11995,
+      "reference_mjdma_24k": 13085,
       "sowcarpet": {
         "hub_name": "Sowcarpet Wholesale Bullion",
         "locality": "Mint Street / NSC Bose Road",
         "market_type": "wholesale_bullion",
-        "rate_22k": 12055,
-        "rate_24k": 13151,
-        "rate_8g": 96440,
+        "rate_22k": 11950,
+        "rate_24k": 13036,
+        "rate_8g": 95600,
         "discount_per_g": -45,
-        "discount_pct": -0.37,
+        "discount_pct": -0.38,
         "discount_range": {
           "min_discount": -65,
           "max_discount": -35,
           "benchmark_discount": -45
         },
         "rate_range": {
-          "min_rate_22k": 12035,
-          "max_rate_22k": 12065
+          "min_rate_22k": 11930,
+          "max_rate_22k": 11960
         },
         "notes": "Raw bullion cast bars traded wholesale ex-GST, ex-making charges"
       },
@@ -74,11 +74,11 @@
         "hub_name": "T. Nagar Showroom Retail",
         "locality": "Usman Road / Panagal Park",
         "market_type": "retail_showroom",
-        "rate_22k": 12280,
-        "rate_24k": 13396,
-        "rate_8g": 98240,
+        "rate_22k": 12175,
+        "rate_24k": 13282,
+        "rate_8g": 97400,
         "retail_showroom_spread": 180,
-        "markup_pct": 1.49,
+        "markup_pct": 1.5,
         "markup_range": {
           "min_spread": 150,
           "max_spread": 220,
@@ -91,10 +91,10 @@
           "city": "Coimbatore",
           "region": "Western Tamil Nadu",
           "cluster_role": "Industrial Jewelry Manufacturing & Casting Cluster",
-          "rate_22k": 12085,
-          "rate_8g": 96680,
+          "rate_22k": 11980,
+          "rate_8g": 95840,
           "basis_spread": -15,
-          "basis_pct": -0.12,
+          "basis_pct": -0.13,
           "basis_range": [
             -15,
             15
@@ -105,10 +105,10 @@
           "city": "Madurai",
           "region": "Southern Tamil Nadu",
           "cluster_role": "Temple Jewelry & Southern Cultural Retail Hub",
-          "rate_22k": 12115,
-          "rate_8g": 96920,
+          "rate_22k": 12010,
+          "rate_8g": 96080,
           "basis_spread": 15,
-          "basis_pct": 0.12,
+          "basis_pct": 0.13,
           "basis_range": [
             -15,
             15
@@ -119,8 +119,8 @@
           "city": "Tiruchirappalli",
           "region": "Central Tamil Nadu",
           "cluster_role": "Central Transit & Regional Distribution Corridor",
-          "rate_22k": 12095,
-          "rate_8g": 96760,
+          "rate_22k": 11990,
+          "rate_8g": 95920,
           "basis_spread": -5,
           "basis_pct": -0.04,
           "basis_range": [
@@ -133,8 +133,8 @@
           "city": "Salem",
           "region": "North-Western Tamil Nadu",
           "cluster_role": "Bullion Refining & Goldsmithing Cluster",
-          "rate_22k": 12090,
-          "rate_8g": 96720,
+          "rate_22k": 11985,
+          "rate_8g": 95880,
           "basis_spread": -10,
           "basis_pct": -0.08,
           "basis_range": [
@@ -146,31 +146,31 @@
       },
       "value_chain_arbitrage": {
         "gross_spread_amount": 225,
-        "gross_spread_pct": 1.87,
+        "gross_spread_pct": 1.88,
         "description": "Gross margin between Sowcarpet wholesale raw bar cash rate and T. Nagar showroom retail price"
       }
     },
     "ibja_benchmark_rate": 11472,
     "macro_parity": {
-      "implied_comex_usd_oz": 4071.7,
+      "implied_comex_usd_oz": 4036.4,
       "usd_inr_benchmark": 87.8,
       "customs_duty_pct": 11.5,
       "gst_pct": 3.0,
-      "import_parity_22k": 12100,
+      "import_parity_22k": 11995,
       "physical_premium_amount": 0,
       "physical_premium_pct": 0.0,
       "parity_status": "Parity Aligned"
     },
     "volatility_cone": {
       "horizon_7d": {
-        "lower": 11386,
-        "upper": 12859
+        "lower": 11286,
+        "upper": 12749
       },
       "horizon_30d": {
-        "lower": 10668,
-        "upper": 13724
+        "lower": 10573,
+        "upper": 13608
       },
-      "prob_test_upper_pct": 0.3,
+      "prob_test_upper_pct": 0.2,
       "prob_test_lower_pct": 5.0
     },
     "trade_standards": {
