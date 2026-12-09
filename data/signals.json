@@ -1,41 +1,41 @@
 {
-  "calculated_at": "2026-12-09T19:20:29.184892+05:30",
+  "calculated_at": "2026-12-10T03:32:09.821821+05:30",
   "price_points_used": 30,
   "rsi": {
-    "rsi_14": 71.69,
-    "rsi_zone": "overbought",
-    "rsi_signal": "SELL"
+    "rsi_14": 68.95,
+    "rsi_zone": "neutral",
+    "rsi_signal": "HOLD"
   },
   "ema_crossover": {
-    "ema_9": 11940.63,
-    "ema_21": 11982.59,
-    "momentum": -41.96,
-    "momentum_pct": -0.3502,
+    "ema_9": 11954.26,
+    "ema_21": 11973.91,
+    "momentum": -19.65,
+    "momentum_pct": -0.1641,
     "signal": "bearish"
   },
   "forecast": {
-    "forecast_1d": 11969,
-    "forecast_3d": 11990,
-    "forecast_7d": 12031,
+    "forecast_1d": 11993,
+    "forecast_3d": 12016,
+    "forecast_7d": 12061,
     "trend_direction": "up",
     "confidence": 0.82
   },
   "support_resistance": {
-    "support": 11420,
+    "support": 11540,
     "resistance": 12100,
-    "pivot": 11843,
+    "pivot": 11883,
     "near_support": false,
     "near_resistance": false
   },
   "sentiment": {
-    "sentiment_score": 62,
+    "sentiment_score": 63,
     "sentiment_label": "Bullish",
     "action_hint": "Momentum favors accumulation on pullbacks.",
     "components": {
-      "rsi_score": 71.69,
-      "momentum_score": 44.75,
+      "rsi_score": 68.95,
+      "momentum_score": 47.54,
       "var_risk_score": 68.0,
-      "spread_score": 76.65
+      "spread_score": 77.0
     }
   }
 }
