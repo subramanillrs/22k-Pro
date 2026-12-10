@@ -1,5 +1,5 @@
 {
-  "calculated_at": "2026-12-10T03:32:09.821821+05:30",
+  "calculated_at": "2026-12-10T06:08:28.146121+05:30",
   "price_points_used": 30,
   "rsi": {
     "rsi_14": 68.95,
@@ -28,14 +28,14 @@
     "near_resistance": false
   },
   "sentiment": {
-    "sentiment_score": 63,
+    "sentiment_score": 62,
     "sentiment_label": "Bullish",
     "action_hint": "Momentum favors accumulation on pullbacks.",
     "components": {
       "rsi_score": 68.95,
       "momentum_score": 47.54,
       "var_risk_score": 68.0,
-      "spread_score": 77.0
+      "spread_score": 73.15
     }
   }
 }
