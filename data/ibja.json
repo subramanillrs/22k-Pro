@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "rate_22k": 11558,
   "rate_24k": 12618,
   "rate_22k_10g": 115579,
@@ -17,7 +17,7 @@
   "purity_24k": "999",
   "source": "IBJA Official (ibjarates.com)",
   "url": "https://ibjarates.com",
-  "fetched_at": "2026-12-15T12:54:15.914808+05:30",
+  "fetched_at": "2026-12-16T02:26:18.893982+05:30",
   "status": "success",
   "is_fallback": false
 }

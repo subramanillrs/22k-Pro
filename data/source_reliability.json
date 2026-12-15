@@ -1,17 +1,12 @@
 {
   "policybazaar": {
-    "attempts": 516,
+    "attempts": 517,
     "successes": 0,
     "success_rate": 0.0,
     "avg_parse_confidence": 0.5,
     "last_success_at": null,
-    "failure_streak": 516,
+    "failure_streak": 517,
     "history": [
-      {
-        "ts": "2026-12-08T05:08:40.851525+05:30",
-        "success": false,
-        "confidence": 0.0
-      },
       {
         "ts": "2026-12-08T12:28:51.511794+05:30",
         "success": false,
@@ -106,22 +101,22 @@
         "ts": "2026-12-15T12:54:16.790994+05:30",
         "success": false,
         "confidence": 0.0
+      },
+      {
+        "ts": "2026-12-16T02:26:19.851595+05:30",
+        "success": false,
+        "confidence": 0.0
       }
     ]
   },
   "bankbazaar": {
-    "attempts": 516,
+    "attempts": 517,
     "successes": 0,
     "success_rate": 0.0,
     "avg_parse_confidence": 0.5,
     "last_success_at": null,
-    "failure_streak": 516,
+    "failure_streak": 517,
     "history": [
-      {
-        "ts": "2026-12-08T05:08:40.086697+05:30",
-        "success": false,
-        "confidence": 0.0
-      },
       {
         "ts": "2026-12-08T12:28:50.926130+05:30",
         "success": false,
@@ -216,22 +211,22 @@
         "ts": "2026-12-15T12:54:16.402600+05:30",
         "success": false,
         "confidence": 0.0
+      },
+      {
+        "ts": "2026-12-16T02:26:19.891698+05:30",
+        "success": false,
+        "confidence": 0.0
       }
     ]
   },
   "moneycontrol": {
-    "attempts": 516,
+    "attempts": 517,
     "successes": 0,
     "success_rate": 0.0,
     "avg_parse_confidence": 0.5,
     "last_success_at": null,
-    "failure_streak": 516,
+    "failure_streak": 517,
     "history": [
-      {
-        "ts": "2026-12-08T05:08:39.751561+05:30",
-        "success": false,
-        "confidence": 0.0
-      },
       {
         "ts": "2026-12-08T12:28:51.958342+05:30",
         "success": false,
@@ -324,6 +319,11 @@
       },
       {
         "ts": "2026-12-15T12:54:16.388155+05:30",
+        "success": false,
+        "confidence": 0.0
+      },
+      {
+        "ts": "2026-12-16T02:26:18.997410+05:30",
         "success": false,
         "confidence": 0.0
       }
