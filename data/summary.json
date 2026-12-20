@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:31:48.763719+05:30",
+  "generated_at": "2026-12-20T21:04:48.038697+05:30",
   "all_time_high": {
     "rate_22k": 16800,
     "date": "2026-01-29"
@@ -10,13 +10,13 @@
   },
   "current_month": {
     "month": "2026-12",
-    "average_22k": 11822,
+    "average_22k": 11819,
     "high": 12100,
     "low": 11490
   },
   "current_year": {
     "year": "2026",
-    "average_22k": 13557,
+    "average_22k": 13554,
     "high": 16800,
     "low": 11420
   },
@@ -25,9 +25,9 @@
     "high": 12100,
     "low": 11420
   },
-  "total_records": 1473,
+  "total_records": 1474,
   "quant": {
-    "calculated_at": "2026-12-20T18:31:48.738173+05:30",
+    "calculated_at": "2026-12-20T21:04:48.026139+05:30",
     "rate_22k": 11685,
     "rate_8g": 93480,
     "volatility_30d_annualized": 0.172,
@@ -39,15 +39,15 @@
     "var_95_1d_lower_bound": 11477,
     "var_95_1d_upper_bound": 11893,
     "max_drawdown_30d_pct": 3.51,
-    "chennai_premium_amount": 179,
-    "chennai_premium_pct": 1.56,
+    "chennai_premium_amount": 237,
+    "chennai_premium_pct": 2.07,
     "sowcarpet_wholesale_22k": 11640,
     "sowcarpet_discount_pct": -0.39,
     "retail_showroom_spread": 180,
     "retail_showroom_rate_22k": 11865,
     "retail_showroom_markup_pct": 1.54,
     "submarket_spreads": {
-      "calculated_at": "2026-12-20T18:31:48.739502+05:30",
+      "calculated_at": "2026-12-20T21:04:48.026683+05:30",
       "reference_mjdma_22k": 11685,
       "reference_mjdma_24k": 12747,
       "sowcarpet": {
@@ -150,7 +150,7 @@
         "description": "Gross margin between Sowcarpet wholesale raw bar cash rate and T. Nagar showroom retail price"
       }
     },
-    "ibja_benchmark_rate": 11506,
+    "ibja_benchmark_rate": 11448,
     "macro_parity": {
       "implied_comex_usd_oz": 3932.1,
       "usd_inr_benchmark": 87.8,
