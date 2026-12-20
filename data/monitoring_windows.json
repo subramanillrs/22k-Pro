@@ -1,16 +1,16 @@
 {
   "timezone": "Asia/Kolkata",
-  "updated_at": "2026-12-20T21:04:41.471316+05:30",
+  "updated_at": "2026-12-21T01:04:15.884785+05:30",
   "windows": {
     "AM": {
-      "predicted_fix_time": "09:52",
+      "predicted_fix_time": "09:51",
       "arrival_window_90": [
-        "07:43",
-        "12:23"
+        "07:42",
+        "12:22"
       ],
       "polling_starts": "15 min before",
       "duration_minutes": 85,
-      "kde_bandwidth_minutes": 42.28
+      "kde_bandwidth_minutes": 42.57
     },
     "PM": {
       "predicted_fix_time": "16:13",
