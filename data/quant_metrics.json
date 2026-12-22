@@ -1,34 +1,34 @@
 {
-  "calculated_at": "2026-12-22T04:57:22.620349+05:30",
-  "rate_22k": 11645,
-  "rate_8g": 93160,
-  "volatility_30d_annualized": 0.1719,
-  "volatility_30d_pct": 17.19,
-  "volatility_daily_pct": 1.083,
-  "var_95_1d_amount": 207.44,
-  "var_95_1d_pct": 1.78,
-  "var_95_1d_8g_amount": 1659.49,
-  "var_95_1d_lower_bound": 11438,
-  "var_95_1d_upper_bound": 11852,
-  "max_drawdown_30d_pct": 3.76,
-  "chennai_premium_amount": 187,
-  "chennai_premium_pct": 1.63,
-  "sowcarpet_wholesale_22k": 11600,
+  "calculated_at": "2026-12-22T11:05:28.984034+05:30",
+  "rate_22k": 11540,
+  "rate_8g": 92320,
+  "volatility_30d_annualized": 0.1741,
+  "volatility_30d_pct": 17.41,
+  "volatility_daily_pct": 1.097,
+  "var_95_1d_amount": 208.23,
+  "var_95_1d_pct": 1.8,
+  "var_95_1d_8g_amount": 1665.84,
+  "var_95_1d_lower_bound": 11332,
+  "var_95_1d_upper_bound": 11748,
+  "max_drawdown_30d_pct": 4.63,
+  "chennai_premium_amount": 82,
+  "chennai_premium_pct": 0.72,
+  "sowcarpet_wholesale_22k": 11495,
   "sowcarpet_discount_pct": -0.39,
   "retail_showroom_spread": 180,
-  "retail_showroom_rate_22k": 11825,
-  "retail_showroom_markup_pct": 1.55,
+  "retail_showroom_rate_22k": 11720,
+  "retail_showroom_markup_pct": 1.56,
   "submarket_spreads": {
-    "calculated_at": "2026-12-22T04:57:22.620920+05:30",
-    "reference_mjdma_22k": 11645,
-    "reference_mjdma_24k": 12704,
+    "calculated_at": "2026-12-22T11:05:28.984743+05:30",
+    "reference_mjdma_22k": 11540,
+    "reference_mjdma_24k": 12589,
     "sowcarpet": {
       "hub_name": "Sowcarpet Wholesale Bullion",
       "locality": "Mint Street / NSC Bose Road",
       "market_type": "wholesale_bullion",
-      "rate_22k": 11600,
-      "rate_24k": 12655,
-      "rate_8g": 92800,
+      "rate_22k": 11495,
+      "rate_24k": 12540,
+      "rate_8g": 91960,
       "discount_per_g": -45,
       "discount_pct": -0.39,
       "discount_range": {
@@ -37,8 +37,8 @@
         "benchmark_discount": -45
       },
       "rate_range": {
-        "min_rate_22k": 11580,
-        "max_rate_22k": 11610
+        "min_rate_22k": 11475,
+        "max_rate_22k": 11505
       },
       "notes": "Raw bullion cast bars traded wholesale ex-GST, ex-making charges"
     },
@@ -46,11 +46,11 @@
       "hub_name": "T. Nagar Showroom Retail",
       "locality": "Usman Road / Panagal Park",
       "market_type": "retail_showroom",
-      "rate_22k": 11825,
-      "rate_24k": 12900,
-      "rate_8g": 94600,
+      "rate_22k": 11720,
+      "rate_24k": 12785,
+      "rate_8g": 93760,
       "retail_showroom_spread": 180,
-      "markup_pct": 1.55,
+      "markup_pct": 1.56,
       "markup_range": {
         "min_spread": 150,
         "max_spread": 220,
@@ -63,8 +63,8 @@
         "city": "Coimbatore",
         "region": "Western Tamil Nadu",
         "cluster_role": "Industrial Jewelry Manufacturing & Casting Cluster",
-        "rate_22k": 11630,
-        "rate_8g": 93040,
+        "rate_22k": 11525,
+        "rate_8g": 92200,
         "basis_spread": -15,
         "basis_pct": -0.13,
         "basis_range": [
@@ -77,8 +77,8 @@
         "city": "Madurai",
         "region": "Southern Tamil Nadu",
         "cluster_role": "Temple Jewelry & Southern Cultural Retail Hub",
-        "rate_22k": 11660,
-        "rate_8g": 93280,
+        "rate_22k": 11555,
+        "rate_8g": 92440,
         "basis_spread": 15,
         "basis_pct": 0.13,
         "basis_range": [
@@ -91,8 +91,8 @@
         "city": "Tiruchirappalli",
         "region": "Central Tamil Nadu",
         "cluster_role": "Central Transit & Regional Distribution Corridor",
-        "rate_22k": 11640,
-        "rate_8g": 93120,
+        "rate_22k": 11535,
+        "rate_8g": 92280,
         "basis_spread": -5,
         "basis_pct": -0.04,
         "basis_range": [
@@ -105,8 +105,8 @@
         "city": "Salem",
         "region": "North-Western Tamil Nadu",
         "cluster_role": "Bullion Refining & Goldsmithing Cluster",
-        "rate_22k": 11635,
-        "rate_8g": 93080,
+        "rate_22k": 11530,
+        "rate_8g": 92240,
         "basis_spread": -10,
         "basis_pct": -0.09,
         "basis_range": [
@@ -118,29 +118,29 @@
     },
     "value_chain_arbitrage": {
       "gross_spread_amount": 225,
-      "gross_spread_pct": 1.94,
+      "gross_spread_pct": 1.96,
       "description": "Gross margin between Sowcarpet wholesale raw bar cash rate and T. Nagar showroom retail price"
     }
   },
   "ibja_benchmark_rate": 11458,
   "macro_parity": {
-    "implied_comex_usd_oz": 3918.6,
+    "implied_comex_usd_oz": 3883.3,
     "usd_inr_benchmark": 87.8,
     "customs_duty_pct": 11.5,
     "gst_pct": 3.0,
-    "import_parity_22k": 11645,
+    "import_parity_22k": 11540,
     "physical_premium_amount": 0,
     "physical_premium_pct": 0.0,
     "parity_status": "Parity Aligned"
   },
   "volatility_cone": {
     "horizon_7d": {
-      "lower": 11109,
-      "upper": 12207
+      "lower": 11002,
+      "upper": 12104
     },
     "horizon_30d": {
-      "lower": 10562,
-      "upper": 12838
+      "lower": 10454,
+      "upper": 12739
     },
     "prob_test_upper_pct": 0.0,
     "prob_test_lower_pct": 5.0
