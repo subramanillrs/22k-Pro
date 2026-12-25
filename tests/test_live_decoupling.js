@@ -1,4 +1,9 @@
 // Test harness for loadLiveOnly and loadPublishedData decoupling
+if (typeof print !== "function") var print = globalThis.console.log;
+if (typeof readFile !== "function" && typeof require === "function") {
+  const _fs = require("fs");
+  var readFile = (p) => _fs.readFileSync(p, "utf8");
+}
 let logs = [];
 const printLog = (msg) => print("  " + msg);
 

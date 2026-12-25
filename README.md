@@ -1,61 +1,60 @@
-# Chennai 22K Gold Rate Tracker & Valuation Suite
+# Chennai 22K Gold Pro
 
-A fast, privacy-focused Progressive Web App (PWA) that tracks official **22K and 24K gold rates in Chennai** using daily Madras Jewellers & Diamond Merchants Association (MJDMA) benchmarks.
+An installable, offline-aware Progressive Web App (PWA) for tracking official **Chennai 22K and 24K gold rates** (MJDMA benchmark), cross-checked against GoodReturns and IBJA, with quantitative analytics and a gold savings scheme calculator.
 
-🌐 **Live App**: [https://subramanillrs.github.io/Chennai-22k-gold/](https://subramanillrs.github.io/Chennai-22k-gold/)
+🌐 **Live App**: [https://subramanillrs.github.io/22k-Pro/](https://subramanillrs.github.io/22k-Pro/)
 
 ---
 
 ## Features
 
-- **Live Chennai MJDMA Benchmark**: Real-time tracking of official Chennai 22K per-gram and 8g (one sovereign) prices.
-- **Intraday Session Fixes**: Tracks Morning (AM) and Evening (PM) market fix updates with precise timestamps.
-- **Interactive Price Chart**: Monotone cubic spline curve with scrub crosshairs, baseline comparisons, and multi-range filters (7D, 30D, 90D, 1Y, ALL).
-- **Jewellery & Investment Calculator**: Breakdown of net weight, making charges (percentage or per-gram flat fee), GST (3%), exchange old gold valuation, and receipt slip.
-- **Portfolio & ROI Tracker**: Track purchase lots, cost basis, unrealized gain/loss, and annualized returns (CAGR).
-- **Price Target Alerts**: Set custom threshold alerts stored locally in browser storage.
-- **Offline & PWA Ready**: Installable to home screen on iOS/Android, network-first caching via Service Worker (`sw.js`).
-- **Data Export**: Complete historical dataset exportable as CSV.
+- **Multi-Source Chennai Benchmark**: Tracks official 22K/24K per-gram and 8g (sovereign) prices across LiveChennai (MJDMA), GoodReturns, and IBJA with spread and verification tracking.
+- **Intraday Session Fixes**: Morning (AM) and Evening (PM) fix timestamps and history since August 2023.
+- **Quantitative Analytics & Signals**: Volatility, VaR, drawdown, regional Tamil Nadu basis parity, Sowcarpet wholesale vs. T. Nagar retail spreads, and technical signals (`data/quant_metrics.json`, `data/signals.json`).
+- **Gold Scheme Calculator (`engine/`)**: Python and JavaScript calculators comparing weight-accumulation schemes, cash-bonus schemes, and coin SIPs with XIRR analysis.
+- **Interactive Price Chart & Tools**: Multi-range spline chart, jewellery bill calculator, portfolio & ROI tracker (with sanitized backup import/export), custom price target alerts, CSV export, and Web Audio chime (`gold-chime.js`).
+- **Offline-Aware PWA (`sw.js`)**: Fast network-first caching with timeout fallbacks (`gold22k-shell-v10`).
 
 ---
 
-## Architecture & Data Pipeline
+## Structure
 
-```
-GitHub Actions (Every 5 mins during trading windows + hourly heartbeat)
-   │
-   ├─► Scrapes LiveChennai (MJDMA official Chennai benchmark - Primary)
-   ├─► Scrapes GoodReturns (Cross-verification & fallback - Secondary)
-   │
-   ▼
-update_gold.py
-   │
-   ├─► Adaptive tolerance check (±1.5% or min ₹200 buffer)
-   ├─► Plausibility check (guards against > 8% abnormal jumps)
-   │
-   ▼
-Data Storage (Committed directly to repo)
-   ├─► data/live.json            (Current price, spread, verification status)
-   ├─► data/history.json         (Intraday and daily benchmarks since 2023)
-   ├─► data/health_status.json   (Feed status: ok, stale, degraded, offline)
-   ├─► data/summary.json         (All-time high/low, monthly & yearly averages)
-   └─► data/monitoring_windows.json
-   │
-   ▼
-GitHub Pages (Static Hosting)
-   │
-   ▼
-User Browser / PWA (Loads same-origin data/*.json with offline fallback)
+```text
+22k-Pro/
+├── .github/workflows/main.yml     # Automated 5-min window + hourly monitoring
+├── data/                          # Published live, history, IBJA, quant & signal JSONs
+├── engine/
+│   ├── gold_scheme_calculator.js  # Browser/JS scheme comparator
+│   └── gold_scheme_calculator.py  # Python scheme & XIRR backtest engine
+├── tests/                         # Python & JS regression suites
+├── index.html                     # Single-file PWA shell
+├── gold-chime.js                  # Web Audio API chime module
+├── sw.js                          # Offline Service Worker
+├── update_gold.py                 # Multi-source ingestion & quant pipeline
+├── check_history_gaps.py          # Historical dataset integrity auditor
+├── backfill_history.py            # Historical backfill utility
+└── DESIGN.md                      # Visual & design notes
 ```
 
 ---
 
-## Auditing & Verification
-
-To audit the historical dataset for missing calendar days, out-of-range rates, or abnormal jumps:
+## Verification & Testing
 
 ```bash
+# Audit historical dataset integrity
 python3 check_history_gaps.py data/history.json
+
+# Run gold scheme quantitative tests
+python3 tests/test_gold_scheme.py
+
+# Run pipeline regression tests (requires requests, beautifulsoup4)
+python3 tests/test_pipeline.py
+
+# Run JavaScript tests (Node.js)
+node tests/test_auto_trigger.js
+node tests/test_live_decoupling.js
+node tests/test_sw.js
+node tests/test_ui_fixes.js
 ```
 
 ---
@@ -63,4 +62,3 @@ python3 check_history_gaps.py data/history.json
 ## License
 
 MIT
-

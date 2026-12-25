@@ -1,4 +1,10 @@
-// Test harness for sw.js in JavaScriptCore
+// Test harness for sw.js in JavaScriptCore or Node.js
+if (typeof print !== "function") var print = globalThis.console.log;
+if (typeof load !== "function" && typeof require === "function") {
+  const _fs = require("fs");
+  const _vm = require("vm");
+  var load = (p) => _vm.runInThisContext(_fs.readFileSync(p, "utf8"), { filename: p });
+}
 class URL {
   constructor(url, base) {
     if (url.startsWith("http://") || url.startsWith("https://")) {
@@ -111,6 +117,12 @@ const fetch = async (reqOrUrl, options = {}) => {
 };
 
 // Now load and evaluate sw.js
+if (typeof globalThis !== "undefined") {
+  globalThis.self = self;
+  globalThis.caches = caches;
+  globalThis.fetch = fetch;
+  globalThis.URL = URL;
+}
 print("Evaluating sw.js...");
 load("sw.js");
 

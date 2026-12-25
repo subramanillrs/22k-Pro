@@ -1,6 +1,7 @@
 /**
  * Verification Test Suite for UI, Instant Hydration & Daily Change Bug Fixes
  */
+if (typeof print !== "function") var print = globalThis.console.log;
 
 // Mini DOM mock for JSC
 const mockElements = {};

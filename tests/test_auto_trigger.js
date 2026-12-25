@@ -1,5 +1,6 @@
 // Test suite for Agent 5: Edge Worker Auto-Heal & Stale Data Trigger Bridge
-// Run with: /System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc tests/test_auto_trigger.js
+// Run with: node tests/test_auto_trigger.js (or JSC)
+if (typeof print !== "function") var print = globalThis.console.log;
 
 // Mock environment
 const mockStorage = new Map();
