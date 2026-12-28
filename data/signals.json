@@ -1,41 +1,41 @@
 {
-  "calculated_at": "2026-12-28T07:26:29.121445+05:30",
+  "calculated_at": "2026-12-28T14:26:46.137613+05:30",
   "price_points_used": 30,
   "rsi": {
-    "rsi_14": 35.53,
-    "rsi_zone": "neutral",
-    "rsi_signal": "HOLD"
+    "rsi_14": 27.0,
+    "rsi_zone": "oversold",
+    "rsi_signal": "BUY"
   },
   "ema_crossover": {
-    "ema_9": 11661.24,
-    "ema_21": 11705.0,
-    "momentum": -43.76,
-    "momentum_pct": -0.3738,
+    "ema_9": 11637.24,
+    "ema_21": 11694.09,
+    "momentum": -56.85,
+    "momentum_pct": -0.4861,
     "signal": "bearish"
   },
   "forecast": {
-    "forecast_1d": 11619,
-    "forecast_3d": 11603,
-    "forecast_7d": 11570,
+    "forecast_1d": 11579,
+    "forecast_3d": 11556,
+    "forecast_7d": 11509,
     "trend_direction": "down",
     "confidence": 0.82
   },
   "support_resistance": {
     "support": 11540,
     "resistance": 11775,
-    "pivot": 11660,
-    "near_support": false,
+    "pivot": 11620,
+    "near_support": true,
     "near_resistance": false
   },
   "sentiment": {
-    "sentiment_score": 50,
+    "sentiment_score": 47,
     "sentiment_label": "Neutral",
     "action_hint": "High consolidation; maintain disciplined stop levels.",
     "components": {
-      "rsi_score": 35.53,
-      "momentum_score": 44.39,
+      "rsi_score": 27.0,
+      "momentum_score": 42.71,
       "var_risk_score": 68.0,
-      "spread_score": 78.55
+      "spread_score": 82.65
     }
   }
 }
