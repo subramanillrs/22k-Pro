@@ -1,5 +1,5 @@
 {
-  "calculated_at": "2027-01-02T19:45:22.696490+05:30",
+  "calculated_at": "2027-01-02T22:17:39.459844+05:30",
   "rate_22k": 11590,
   "rate_8g": 92720,
   "volatility_30d_annualized": 0.1297,
@@ -19,7 +19,7 @@
   "retail_showroom_rate_22k": 11770,
   "retail_showroom_markup_pct": 1.55,
   "submarket_spreads": {
-    "calculated_at": "2027-01-02T19:45:22.697003+05:30",
+    "calculated_at": "2027-01-02T22:17:39.460278+05:30",
     "reference_mjdma_22k": 11590,
     "reference_mjdma_24k": 12644,
     "sowcarpet": {
